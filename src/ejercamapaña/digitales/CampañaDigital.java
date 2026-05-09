@@ -8,7 +8,7 @@ public class CampañaDigital {
 
     public CampañaDigital(String nombreCampana,int clics, int conversiones){
         this.nombreCampana= nombreCampana;
-        this.clics= clics;
+        setClics(clics);
         this.conversiones=conversiones;
 
 
@@ -31,7 +31,10 @@ public class CampañaDigital {
     }
 
     public void setClics(int clics) {
-        this.clics = clics;
+        if(clics>0){
+            this.clics = clics;
+        }
+
     }
 
     public void setConversiones(int conversiones) {
@@ -44,6 +47,6 @@ public class CampañaDigital {
         System.out.println("Nombre campana"+nombreCampana);
         System.out.println("Clics"+clics);
         System.out.println("conversiones"+conversiones);
-        System.out.println("Tasa de conversion"+tasaconvencional());
+        System.out.printf("Tasa de conversion %.2f",tasaconvencional());
     }
 }

@@ -11,6 +11,23 @@ public class Sistema {
         intentosFallidos =0;
 
     }
+
+    public String getNombreSistema() {
+        return nombreSistema;
+    }
+
+    public void setNombreSistema(String nombreSistema) {
+        this.nombreSistema = nombreSistema;
+    }
+
+    public int getIntentosFallidos() {
+        return intentosFallidos;
+    }
+
+    public void setIntentosFallidos(int intentosFallidos) {
+        this.intentosFallidos = intentosFallidos;
+    }
+
     public void registarIntentoFallido(){
         intentosFallidos++;
         System.out.println("Numero de registros fallidos"+intentosFallidos);
